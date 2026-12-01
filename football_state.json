@@ -1,5 +1,7 @@
 {
-  "alerted_bets": {},
+  "alerted_bets": {
+    "1b63a3566be0565c98f62582f98a34e3:totals:Under": "2026-12-01T09:40:56.711473+00:00"
+  },
   "bet_log": [
     {
       "timestamp": "2026-08-25T00:22:17.432475+00:00",
@@ -472,6 +474,17 @@
       "bookmaker": "Sky Bet",
       "edge": 13.7,
       "confidence": 49,
+      "result": "pending"
+    },
+    {
+      "timestamp": "2026-12-01T09:40:56.711490+00:00",
+      "teams": "Udinese vs Frosinone",
+      "market": "totals",
+      "selection": "Under",
+      "odds": 2.65,
+      "bookmaker": "Betsson",
+      "edge": 4.6,
+      "confidence": 31,
       "result": "pending"
     }
   ]
