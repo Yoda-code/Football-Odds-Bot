@@ -1,6 +1,7 @@
 {
   "alerted_bets": {
-    "3baadc83020fffc88db62884a1069b73:totals:Under": "2026-12-04T10:29:20.540368+00:00"
+    "3baadc83020fffc88db62884a1069b73:totals:Under": "2026-12-04T10:29:20.540368+00:00",
+    "0ee7d2de961840b4b4d87dbb1ba3655f:totals:Under": "2026-12-04T20:13:19.583161+00:00"
   },
   "bet_log": [
     {
@@ -507,6 +508,17 @@
       "bookmaker": "Betsson",
       "edge": 8.8,
       "confidence": 39,
+      "result": "pending"
+    },
+    {
+      "timestamp": "2026-12-04T20:13:19.583180+00:00",
+      "teams": "Borussia Monchengladbach vs Eintracht Frankfurt",
+      "market": "totals",
+      "selection": "Under",
+      "odds": 2.83,
+      "bookmaker": "Betsson",
+      "edge": 5.3,
+      "confidence": 30,
       "result": "pending"
     }
   ]
